@@ -1,0 +1,21 @@
+{
+  "api_request": [
+    "timestamp",
+    "T3",
+    "T8",
+    "RH_out",
+    "lights",
+    "Press_mm_hg"
+  ],
+  "model_features": [
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "T3",
+    "T8",
+    "RH_out",
+    "lights",
+    "Press_mm_hg"
+  ],
+  "timestamp_format": "%Y-%m-%d %H:%M:%S"
+}

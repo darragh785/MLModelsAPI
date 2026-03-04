@@ -1,0 +1,13 @@
+services:
+ mlmodelsapi:
+  image: mlmodelsapi
+  build:
+   context: .
+   dockerfile: ./Dockerfile
+  container_name: model-api
+  restart: unless-stopped
+  ports:
+   - "8003:8000"
+  volumes:
+   # Optional: for updating model file without rebuilding image
+   - ./model:/app/model:ro
